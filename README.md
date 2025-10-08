@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![Ishan's GitHub stats](https://beautiful-github-homepage.vercel.app/api?username=FOCKS8923)](https://github.com/ishandutta2007/beautiful-github-homepage)
 <!--
 **FOCKS8923/FOCKS8923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
